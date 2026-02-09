@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://ngls12q1kt7d"]
+
+[ext_resource type="PackedScene" uid="uid://bthdufkcews3p" path="res://screnes/plot/plot.tscn" id="1_lesf8"]
+
+[node name="main" type="Node2D"]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+
+[node name="plot" parent="." instance=ExtResource("1_lesf8")]
+
+[node name="plot3" parent="." instance=ExtResource("1_lesf8")]
+position = Vector2(558, 297)
+
+[node name="plot4" parent="." instance=ExtResource("1_lesf8")]
+position = Vector2(277, 302)
+
+[node name="plot5" parent="." instance=ExtResource("1_lesf8")]
+position = Vector2(-1, 297)
+
+[node name="plot6" parent="." instance=ExtResource("1_lesf8")]
+position = Vector2(548, 2)
+
+[node name="plot7" parent="." instance=ExtResource("1_lesf8")]
+position = Vector2(280, 3)

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="CropData" load_steps=2 format=3 uid="uid://blvmlu5lgmnr2"]
+
+[ext_resource type="Script" uid="uid://boptuxcu4mn0o" path="res://scripts/CropData.gd" id="1_ybm2k"]
+
+[resource]
+script = ExtResource("1_ybm2k")
+metadata/_custom_type_script = "uid://boptuxcu4mn0o"
